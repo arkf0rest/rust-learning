@@ -1,10 +1,22 @@
-**/target/
+# Rust
+target/
+debug/
+**/*.rs.bk
 *.pdb
 *.exe
+**/mutants.out*/
+rustc-ice-*.txt
+
+# Environment variables
 .env
 .env.*
 !.env.example
+
+# Operating systems
 .DS_Store
 Thumbs.db
+Desktop.ini
+
+# IDE
 .idea/
 .vscode/
