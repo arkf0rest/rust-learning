@@ -1,0 +1,10 @@
+**/target/
+*.pdb
+*.exe
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

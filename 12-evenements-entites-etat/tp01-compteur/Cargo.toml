@@ -1,0 +1,9 @@
+[package]
+name = "c12_tp01_compteur"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+
+[workspace]

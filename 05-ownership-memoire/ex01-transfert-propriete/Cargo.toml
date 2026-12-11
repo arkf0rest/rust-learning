@@ -1,0 +1,7 @@
+[package]
+name = "c05_ex01_transfert_propriete"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]

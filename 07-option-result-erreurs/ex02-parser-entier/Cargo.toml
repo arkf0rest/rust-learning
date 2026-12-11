@@ -1,0 +1,7 @@
+[package]
+name = "c07_ex02_parser_entier"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]

@@ -1,0 +1,7 @@
+[package]
+name = "c01_ex01_premier_programme"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]

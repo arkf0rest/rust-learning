@@ -1,0 +1,9 @@
+[package]
+name = "c11_tp01_layout"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+
+[workspace]

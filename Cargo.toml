@@ -1,0 +1,23 @@
+[workspace]
+resolver = "3"
+members = [
+    "01-installation/ex01-premier-programme",
+    "02-variables-types-fonctions/ex01-prix-ttc",
+    "02-variables-types-fonctions/ex02-maximum",
+    "02-variables-types-fonctions/ex03-mutabilite",
+    "03-boucles-tableaux-collections/tp01-tri-insertion",
+    "04-structures-methodes-enums/ex01-morceau",
+    "05-ownership-memoire/ex01-transfert-propriete",
+    "06-borrowing-lifetimes/ex01-augmenter",
+    "07-option-result-erreurs/ex01-premier-positif",
+    "07-option-result-erreurs/ex02-parser-entier",
+    "08-traits-generiques-closures/ex01-filtrer-notes",
+    "09-modules-tests/tp01-bibliotheque-cli",
+]
+exclude = [
+    "10-premiere-fenetre-gpui/ex01-fenetre",
+    "11-layout-composants-styles/tp01-layout",
+    "12-evenements-entites-etat/tp01-compteur",
+    "13-persistance-architecture-async/tp01-sauvegarde-json",
+    "14-projet-final/music-library",
+]
